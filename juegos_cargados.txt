@@ -1,0 +1,8 @@
+1|80.000000|dragonball      
+2|50.000000|mortalkombat
+3|60.000000|halflife
+4|30.000000|madagascar
+5|50.000000|theforest
+6|40.000000|counterstrike
+7|50.000000|deadisland
+

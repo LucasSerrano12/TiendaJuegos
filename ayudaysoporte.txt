@@ -1,0 +1,44 @@
+        ######################
+     BIENVENIDO A NUESTRA TIENDA!
+        ######################
+
+ Aqui tienes una guia rapida para ayudarte a navegar y aprovechar al maximo nuestros servicios:
+
+1. Iniciar Sesion:
+      - Selecciona la opcion "Iniciar Sesion" en el menu principal.
+      - Ingresa tu nombre de usuario y clave cuando se le solicite.
+      - Si no tienes una cuenta, asegurate de registrarte primero.
+
+2. Registro de Usuario:
+      - Si eres nuevo, selecciona la opcion de "Registrarse" desde el menu principal.
+      - escribe los datos requeridos, como tu nombre de usuario y una clave numerica segura.
+      - Una vez registrado, podrás iniciar sesion y acceder a nuestra tienda.
+
+3. Navegacion en la Tienda:
+      - Una vez iniciada la sesion, podras ver y explorar todo el menu de la tienda:
+     
+      3.1 Ver perfil:
+      - puedes observar tu nombre de usuario y el saldo actual de tu billetera.
+    
+      3.2 Explorar juegos: 
+      - Se visualiza los juegos y sus precios.
+    
+      3.3 Comprar Juegos:
+      - Asegurese de tener saldo en su cuenta o la compra sera cancelada.
+      - Seleccione el  id de juego que  desea comprar.
+      - Puedes cancelar la compra en caso de arrepentirte.
+      - Reingrese su clave para confirmar que es usted .
+      - si todo esta en orden , disfrute del juego
+
+      3.4 Cargar saldo:
+      - Seleccione su metodo de pago favorito para cargar saldo.
+      - Se le solicitara los datos de la tarjeta.
+      - Se realiza la compra y se imprime su recibo.
+
+     3.5 Cerrar sesion:
+      - Se cierra la cuenta del usuario actual y se vuelve al menu principal.
+  
+   ######################################
+Disfruta de tu experiencia en nuestra tienda!
+   ######################################
+
